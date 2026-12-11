@@ -1,0 +1,40 @@
+{
+  "title": "Blinq in Prolog",
+  "tagline": "A terminal version of the Blinq connection game in Prolog, with a greedy AI and a live evaluation bar.",
+  "year": 2024,
+  "context": "University course (FEUP – Functional and Logic Programming, L.EIC 3rd year, 2024/25)",
+  "team": [
+    { "name": "Alexandre Torres Costa", "role": "Win detection (DFS), move validation, colour system, AI, menus and board configurations" },
+    { "name": "Sofia Afonso Gonçalves", "role": "UI design and board rendering, input validation, evaluation (value) mechanics" }
+  ],
+  "myRole": "Co-developer (50/50 split): win detection with DFS, move and stacking validation, colour system, the AI, menus and board configurations.",
+  "tags": ["game", "board-game", "prolog", "ai", "terminal", "university"],
+  "tech": ["Prolog", "SICStus Prolog 4.9", "SWI-Prolog", "ANSI terminal graphics"],
+  "highlights": [
+    "Live evaluation bar: a 0–1 score drawn between the boards after every move, the same score the level-2 AI uses to choose its moves",
+    "Win detection with a depth-first search over connected cells of each colour, seeded from each player's starting side",
+    "Greedy level-2 AI: generates every legal move with setof/3, takes an immediate win if there is one, otherwise maximises the evaluation",
+    "3D stacking rules: two boards (colours and heights) and parity-based alignment, so stacked pieces straddle the ones below",
+    "Menu flow written as a state machine (state/5 and transition/3 clauses)",
+    "Fully terminal-rendered UI using Unicode block characters and ANSI colours, with configurable board size, layout and colours"
+  ],
+  "media": {
+    "hero": "media/hero.gif",
+    "thumbnail": "media/thumbnail.png",
+    "screenshots": [
+      "media/screenshots/01-main-menu.png",
+      "media/screenshots/02-color-config.png",
+      "media/screenshots/03-human-vs-ai.png",
+      "media/screenshots/04-ai-vs-ai-4x4.png",
+      "media/screenshots/05-winner.png",
+      "media/screenshots/06-late-game.png"
+    ],
+    "clips": ["media/clips/ai-vs-ai-game.mp4"]
+  },
+  "links": {
+    "repo": "https://github.com/alexandre2004costa/PFL2",
+    "video": "",
+    "demo": "",
+    "report": ""
+  }
+}
